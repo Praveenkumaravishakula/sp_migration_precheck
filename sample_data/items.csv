@@ -1,0 +1,12 @@
+path,size_bytes,type
+Policies,0,folder
+Policies/HR,0,folder
+Policies/HR/Leave Policy.docx,48213,file
+Policies/HR/leave policy.docx,48213,file
+Policies/Finance/Q1: Budget*.xlsx,90211,file
+Policies/Finance/desktop.ini,120,file
+Policies/IT/~$Security Standard.docx,162,file
+Policies/IT/Backup Archive.zip,3221225472,file
+Policies/Legal/Contracts/2024/Vendors/Archive/Old/Superseded/Draft/Final/Final-v2/Agreement.pdf,502113,file
+Policies/Legal/A very long folder name that keeps going and going to simulate real-world nesting problems in legacy file shares/Another extremely long subfolder name used by a team that never expected migration to happen/Subfolder with descriptive text for the project phase and department/Annual report final reviewed approved version 7 FINAL.docx,88001,file
+Policies/Ops/trailing space ,0,folder
